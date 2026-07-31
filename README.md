@@ -1,28 +1,9 @@
-# DataTour 2025 — Credit Scoring
+# Credit scoring, DataTour 2025
 
-Modèle de Machine Learning développé pour le **DataTour 2025**, classé **3ᵉ au plan national**.
+Le problème posé au DataTour 2025 : à partir des informations d'un client, estimer la probabilité qu'il rembourse son prêt.
 
-## Objectif
+J'ai passé le plus clair du temps sur les données plutôt que sur le modèle. Beaucoup de valeurs manquantes, et quelques variables client qui ne servaient pas à grand-chose telles quelles mais devenaient utiles une fois recombinées. Le modèle final est un LightGBM, validé en cross-validation et évalué à l'AUC, puisque ce qui compte ici est de bien séparer les bons des mauvais payeurs plutôt que de coller à un seuil fixé d'avance.
 
-Prédire la probabilité qu'un client rembourse un prêt, à partir de ses caractéristiques
-socio-économiques et de son historique, afin d'appuyer la décision d'octroi de crédit.
+Ce travail a terminé 3e au plan national.
 
-## Approche
-
-- Exploration et nettoyage des données, traitement des valeurs manquantes
-- Feature engineering sur les variables client
-- Modèle de classification **LightGBM**, avec validation croisée
-- Évaluation orientée discrimination du risque (AUC)
-
-## Stack
-
-`Python` · `LightGBM` · `Scikit-learn` · `Pandas` · `NumPy`
-
-## Résultat
-
-3ᵉ place au plan national — DataTour 2025.
-
----
-
-Auteur : **Thibaut TCHINHOUN** — élève ingénieur en Génie Mathématique et Modélisation (ENSGMM, UNSTIM Abomey)
-Portfolio : https://tchinhounthibautportfolio.vercel.app/
+Python, LightGBM, scikit-learn, pandas.
